@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Apa yaaaa</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Comic Neue', cursive;
+      background: linear-gradient(135deg, #ffe4ec, #ffd6f5);
+      text-align: center;
+      padding: 50px;
+      margin: 0;
+      min-height: 100vh;
+      overflow-y: auto;
+      position: relative;
+    }
+
+    /* Hati jatuh */
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 24px;
+      color: pink;
+      animation: fall linear infinite;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+
+    .hidden { display: none; }
+
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+    }
+
+    .letter {
+      border: 2px dashed pink;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+      display: inline-block;
+      max-width: 500px;
+      z-index: 2;
+      position: relative;
+      margin-top: 20px;
+    }
+
+    .cute { animation: bounce 1s infinite; }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-50px); opacity: 0; }
+    }
+
+    
+    .ig-button {
+      background-color: #ff4da6;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+      font-family: 'Comic Neue', cursive;
+    }
+
+    .ig-button:hover {
+      background-color: #e60073;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  
+  <div id="nameCheck">
+    <h2>Haloo cantik 🥰</h2>
+    <p>ketik namanya dongggg</p>
+    <input type="text" id="nameInput" placeholder="Nama kamu..." />
+    <br><br>
+    <button onclick="checkName()">Lanjut</button>
+    <p id="warning" style="color:red;"></p>
+  </div>
+
+  
+  <div id="letterPage" class="hidden">
+    <h2 class="cute">💌 Buat Kamu 💌</h2>
+    <div class="letter">
+      <p>Hai Lilieee 😊</p>
+      <p>Sebelumnyaa, let me appreciate you and say congratss lianyyy, kamu udah berhasill menjadi pribadi yang jauh lebih berkembang dari sebelumnyaa, 
+      aku banggaa banget punya temen kayak kamuu, apalagi smester ini kita kayak berjuang bareng gitu yaa (walaupun ga terlalu banyak). 
+      Dan yang terkerennyaa kamu dapet ips 3,85. What an amazingg poin.. kamu bisa masuk KBM dan berhasil menjadi kapingg itu kerennn bgttt. 
+      Ak bener bener banggaaaa sama lianyy. Walapun di smester dua ini sangat kejam buat lianyy, bukan cuma dari kampus ajaa, tapi masalah dari lain punn. kamu bisa hadapi nya dengan baikk dan kuatt. U did a great jobb anak cantiikk. I know its hard for youu, but u really did it!! I'M SO PROUD OF YOUUUU💖.</p>  
+      <p>Makasii yaa udahh mauu capek capekk melawan semuanyaa, meskipun ini berat bangett tapi percaya yaa cantikk kalo semuanya ga ada yang sia siaa</p>
+      <p>Aku senengg banget Liat kamu bener bener happy akhir akhir iniii, maafin aku yaa kalau aku masih sering bikin kamu kesal dan lain lainn</p>
+      <p>Aku selalu ada disinii koo buat kamuu, aku tarik kata kata aku yang kemarin kalau aku udah cukup sampai anagata selesai. Aku tarik ituu, dann aku masih bakal terus disniii buat kamuuu</p>
+      <p>Aku merasa beruntung dan bersyukurr banget bisa kenal kamuu, aku seneng deket sama kamu, aku nyaman deket sama kamu,aku merasa semangatt setiap di deket kamuu. Dan aku ingin balas kebaikan aku untuk tidak meninggalkan kamu sendirian disinii</p>
+      <p>inget yaa Kamu ga sendiriann, banyak yang sayang kamuu. Dan kamu harus tau kalo kamu pantes dapetin ituu</p>
+      <p>Oh yaa satuu lagii, Jangan insecure yaaa cantikkk, Kamu cantikk, Kamu kerenn, hebatt udah mandirii, Kuatt melewati semuanyaa, Im so proud of youuu. You pretty just the way you areee.</p>
+      <p>Aku bener bener mengagumi kamu layak nya aku memandang langit. Aku tidak pernah bosan mengaumi indahnya langit.Seiap hari Langit memberikan kejutan. Aku bakal terus mengagumi kamu layaknya aku memandang langit yang indah even itu kondisi apapun. Setelah Menakutkan nya badan dan petir yang menyambar di langit, Langit akan memberikan pelangi yang indah. Di kesunyian dan kegelapan langit malam, langit memberikan bulan dan bintang yang bersinar lalu memunculkan matahri di ke-esokan harinya </p>
+      <p>I know im not the person, but i feel grateful to be your friends, and im so proud of youu. So i think i have to aprreciate youu because you deserve it</p>
+      <p>It might feel a bit weird. But, I love you</p>
+      <p> From your bestfrienddd (B) </p>
+
+      
+      <button class="ig-button" onclick="window.location.href='https://www.instagram.com/p/DNdkhffiQdw/?utm_source=ig_web_copy_link'">
+        Pencet inii
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const allowedNames = ["liany", "lia", "lilie"];
+
+    function checkName() {
+      const input = document.getElementById("nameInput").value.trim().toLowerCase();
+      const warning = document.getElementById("warning");
+      if (allowedNames.includes(input)) {
+        document.getElementById("nameCheck").classList.add("hidden");
+        document.getElementById("letterPage").classList.remove("hidden");
+        window.scrollTo({top:0, behavior:'smooth'});
+      } else {
+        warning.innerText = "Kayaknya kamu bukan orang yang aku maksud dehh 🤔";
+      }
+    }
+
+   
+    function createFallingHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerText = ["💗","💖","💓","💕","💘","💝"][Math.floor(Math.random()*6)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    }
+    setInterval(createFallingHeart, 400);
+
+    
+    document.addEventListener("click", function(e) {
+      const burst = document.createElement("div");
+      burst.innerText = ["💖","💘","💝","💕"][Math.floor(Math.random()*4)];
+      burst.style.position = "absolute";
+      burst.style.left = (e.pageX - 10) + "px";
+      burst.style.top = (e.pageY - 10) + "px";
+      burst.style.fontSize = "24px";
+      burst.style.pointerEvents = "none";
+      burst.style.zIndex = 9999;
+      burst.style.animation = "floatUp 1s ease-out forwards";
+      document.body.appendChild(burst);
+      setTimeout(() => burst.remove(), 1000);
+    });
+  </script>
+</body>
+</html>
